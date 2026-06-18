@@ -17,7 +17,7 @@ export default function HeroSection() {
                         <h1 className="mt-6 text-4xl font-extrabold leading-tight md:text-5xl lg:text-6xl">
                             Membentuk Generasi
                             <span className="block text-yellow-300">
-                                Beriman, Berilmu & Berprestasi
+                                Nahdatul Wathan yang Pro Pancor
                             </span>
                         </h1>
 
