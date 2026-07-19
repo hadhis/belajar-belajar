@@ -4,7 +4,7 @@ import {
     type ChangeEvent,
     type FormEvent,
 } from "react";
-import type { User } from "../types/user";
+// import type { User } from "../types/user";
 
 interface LoginProps {
     onClose: () => void;
@@ -29,9 +29,9 @@ export default function Login({ onClose }: LoginProps) {
         const savedUser = localStorage.getItem("user");
 
         if (savedUser) {
-            const user: User = JSON.parse(savedUser);
+            // const user: User = JSON.parse(savedUser);
 
-            console.log("User sudah login:", user.name);
+            // console.log("User sudah login:", user.name);
         }
     }, []);
 
