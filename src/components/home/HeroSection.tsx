@@ -71,7 +71,7 @@ const slides: HeroSlide[] = [
         id: 4,
         image: "/images/hero/hero-4.jpg",
         eyebrow: "Yayasan Pendidikan Islam",
-        title: "Bersama Membangun Peradaban Melalui Pendidikan",
+        title: "Bersama Membangun Melalui Pendidikan",
         description:
             "Menjadi pusat pendidikan, dakwah, dan pengabdian masyarakat yang terus berkembang mengikuti kebutuhan zaman.",
     },
